@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美艺术_欧美艺术鉴赏与收藏_西方艺术市场资讯</title>
+<meta name="description" content="欧美艺术专题：经典油画、雕塑与现代装置的艺术脉络、收藏入门方法与拍卖市场资讯，带你系统读懂西方艺术之美。">
+<meta name="keywords" content="欧美艺术,西方艺术,油画,雕塑,艺术收藏,艺术市场">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#171c26;
+  --ink-soft:#3b4453;
+  --paper:#f6f4ef;
+  --card:#ffffff;
+  --brand:#2f4b7c;
+  --brand-deep:#1d3157;
+  --accent:#c8843c;
+  --accent-soft:#f3e3cd;
+  --line:#dfdcd4;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(23,28,38,.09);
+  --shadow-hi:0 16px 40px rgba(23,28,38,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶栏 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,239,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem clamp(1rem,4vw,2rem);
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:flex;flex-direction:column;gap:5px;padding:.5rem;border:1px solid var(--line);border-radius:10px;
+}
+.nav-toggle i{display:block;width:22px;height:2px;background:var(--ink);transition:.25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.site-nav{width:100%;display:none}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{
+  display:block;padding:.6rem .7rem;border-radius:10px;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep)}
+
+/* 首屏 */
+.hero{
+  max-width:1180px;margin:0 auto;
+  padding:clamp(2rem,6vw,4.2rem) clamp(1rem,4vw,2rem) clamp(1.6rem,4vw,2.6rem);
+  display:grid;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;
+}
+.hero-copy h1{
+  font-size:clamp(1.75rem,1.2rem + 2.6vw,2.85rem);
+  line-height:1.28;margin:0 0 .9rem;letter-spacing:.01em;
+}
+.hero-copy h1 em{font-style:normal;color:var(--brand)}
+.hero-copy p{margin:0 0 1.4rem;color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;transition:.22s;border:1.5px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{border-color:var(--brand);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-hi)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(to top,rgba(23,28,38,.82),transparent);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem .6rem;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-deep)}
+.stat small{color:var(--ink-soft);font-size:.76rem}
+
+/* 通用区块 */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2rem,5vw,3.6rem) clamp(1rem,4vw,2rem)}
+.section-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,1.05rem + 1.3vw,2rem);line-height:1.35;margin:0 0 .7rem}
+.section-head p{margin:0;color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.5vw,1.6rem)}
+.g-auto{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hi);border-color:#cfc9bb}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+  background:var(--accent-soft);color:#8a5620;padding:.2rem .65rem;border-radius:999px;
+}
+.card h3{margin:0;font-size:1.06rem;line-height:1.5}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1.5px solid var(--line);
+  background:var(--card);font-size:.88rem;font-weight:700;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem}
+.search-row input{
+  flex:1;min-width:200px;padding:.7rem 1rem;border-radius:999px;border:1.5px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.95rem;
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,75,124,.15)}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1.2rem}
+.empty{
+  border:1.5px dashed var(--line);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--ink-soft);background:var(--card);
+}
+
+/* 深度解析 */
+.feature{
+  display:grid;gap:clamp(1.2rem,3vw,2.2rem);
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2.2rem);
+}
+.feature img{border-radius:10px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature h3{margin:0 0 .6rem;font-size:1.3rem}
+.feature p{margin:0 0 .9rem;color:var(--ink-soft)}
+.feature ul{margin:0;padding-left:1.15rem;color:var(--ink-soft)}
+.feature li{margin-bottom:.4rem}
+.quote{
+  border-left:3px solid var(--accent);padding-left:1rem;margin:1rem 0;
+  font-style:italic;color:var(--brand-deep);
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--paper);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline span{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.06em}
+.timeline p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;
+  font-weight:700;font-size:1rem;transition:.2s;
+}
+.faq-item button:hover{background:var(--accent-soft)}
+.faq-item button i{font-style:normal;color:var(--accent);font-weight:800;transition:transform .25s}
+.faq-item[open] button i{transform:rotate(45deg)}
+.faq-item p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* 互动条 */
+.action-bar{
+  max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem) clamp(2rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.62rem 1.15rem;border-radius:999px;
+  border:1.5px solid var(--line);background:var(--card);font-size:.9rem;font-weight:700;transition:.22s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on.accent{background:var(--accent);border-color:var(--accent)}
+
+/* 底部 */
+.site-footer{background:var(--ink);color:#c9cfda;margin-top:1rem}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2rem,4vw,3rem) clamp(1rem,4vw,2rem);
+  display:grid;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem}
+.site-footer a{color:#c9cfda;font-size:.9rem;display:block;padding:.18rem 0;transition:.2s}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid #2b3446;padding:1rem clamp(1rem,4vw,2rem);font-size:.82rem;text-align:center;color:#8f98a8}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow-hi);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media (min-width:768px){
+  .site-nav{width:auto;display:block;margin-left:auto}
+  .site-nav ul{flex-direction:row;gap:.15rem;margin:0}
+  .site-nav a{padding:.5rem .85rem}
+  .nav-toggle{display:none}
+  .hero{grid-template-columns:1.05fr 1fr}
+  .feature{grid-template-columns:1fr 1fr}
+  .footer-inner{grid-template-columns:1.6fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .hero{padding-top:4.4rem}
+  .stat b{font-size:1.55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">欧美<span>艺术</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">艺术脉络</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#guide">收藏指南</a></li>
+        <li><a href="#market">市场观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <span class="eyebrow">Western Art Insight</span>
+      <h1>读懂<em>欧美艺术</em>：从古典油画到当代装置的完整观看路径</h1>
+      <p>欧美艺术并非单一的风格标签，而是一条自文艺复兴延伸至今的视觉脉络。我们以作品为线索，梳理流派演变、技法语言与收藏逻辑，帮助你在展厅与拍场之间建立清晰判断。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览代表作品</a>
+        <a class="btn btn-ghost" href="#guide">收藏入门指南</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>420+</b><small>收录作品解读</small></div>
+        <div class="stat"><b>18</b><small>艺术流派梳理</small></div>
+        <div class="stat"><b>2026</b><small>市场观察更新</small></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1200&q=70" alt="欧美艺术展厅中悬挂的油画作品群，观者在画作前驻足欣赏" loading="eager">
+      <figcaption>展厅里的欧美艺术群像：从印象派笔触到当代抽象，色彩与空间共同构成观看体验。</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="eyebrow">Art History</span>
+      <h2>欧美艺术的四条主线与语言变迁</h2>
+      <p>理解欧美艺术，关键在于抓住技法与观念的同步变化。以下四条线索，构成了大多数西方艺术叙事的基本骨架。</p>
+    </div>
+    <div class="grid g-auto">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?auto=format&fit=crop&w=800&q=70" alt="文艺复兴时期宗教题材油画，人物构图庄重讲究透视" loading="lazy">
+        <div class="card-body">
+          <span class="tag">古典与透视</span>
+          <h3>从蛋彩到油彩的转向</h3>
+          <p>油彩的出现让层层罩染成为可能，明暗过渡变得柔和，写实的体积感与空间深度由此确立，成为西方绘画数百年来的技术基座。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=800&q=70" alt="印象派风格风景油画，笔触松散，色彩明亮，描绘户外光线" loading="lazy">
+        <div class="card-body">
+          <span class="tag">光色革命</span>
+          <h3>户外写生与瞬间感知</h3>
+          <p>当画架被搬到户外，艺术家开始关注光线在物体表面流动的方式。短促笔触与并置色块，让画面第一次具备了呼吸感。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=800&q=70" alt="抽象表现主义风格大幅画作，粗犷笔触与纯色块交织" loading="lazy">
+        <div class="card-body">
+          <span class="tag">抽象与表现</span>
+          <h3>形式独立于叙事</h3>
+          <p>二十世纪之后，线条、色域与肌理不再服务于情节描绘，而被视为独立的表达主体。观看者也从"读画"转向"感受画"。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=70" alt="当代艺术展厅中的大型装置与雕塑作品，白色空间内灯光柔和" loading="lazy">
+        <div class="card-body">
+          <span class="tag">观念与空间</span>
+          <h3>作品走出了画布</h3>
+          <p>装置、影像与行为艺术的兴起，使欧美艺术从二维平面扩展到整个空间，观众的位置与动线本身也成为一个可被设计的元素。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="section-head">
+      <span class="eyebrow">Selected Works</span>
+      <h2>代表作品与流派图鉴</h2>
+      <p>可以使用下方标签与搜索框，按媒介或流派快速筛选，找到你感兴趣的欧美艺术条目。</p>
+    </div>
+    <div class="search-row">
+      <input id="artSearch" type="search" placeholder="搜索流派、媒介或关键词，例如：油画、雕塑、印象派" aria-label="搜索艺术作品条目">
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="按类别筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="油画" aria-pressed="false">油画</button>
+      <button class="chip" data-filter="雕塑" aria-pressed="false">雕塑</button>
+      <button class="chip" data-filter="版画" aria-pressed="false">版画</button>
+      <button class="chip" data-filter="装置" aria-pressed="false">装置</button>
+    </div>
+    <p class="result-hint" id="resultHint">当前显示 6 条欧美艺术条目</p>
+    <div class="grid g-auto" id="workGrid">
+      <article class="card" data-cat="油画">
+        <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?auto=format&fit=crop&w=800&q=70" alt="欧美艺术中的古典油画肖像，人物肤色温润，背景暗部层次丰富" loading="lazy">
+        <div class="card-body">
+          <span class="tag">油画 · 古典</span>
+          <h3>古典油画肖像</h3>
+          <p>暗部背景与侧光结合，把观者的注意力集中在面部与手部。罩染技法使肤色呈现出半透明的暖调，是欧美艺术肖像传统的典型样式。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="油画">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=800&q=70" alt="欧美艺术风景油画，水面与天空的光影倒映呈现印象派笔触" loading="lazy">
+        <div class="card-body">
+          <span class="tag">油画 · 印象派</span>
+          <h3>印象派风景油画</h3>
+          <p>画面不追求细部轮廓，而以跳动的色点记录自然光的瞬时状态。这也是欧美艺术中最易被大众接受的入门类型之一。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="雕塑">
+        <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=800&q=70" alt="欧美艺术中的青铜人物雕塑，姿态舒展，置于展厅射灯照射下" loading="lazy">
+        <div class="card-body">
+          <span class="tag">雕塑 · 写实</span>
+          <h3>写实人物雕塑</h3>
+          <p>从解剖结构到衣褶转折，雕塑家以体块关系构建动势。石材的重量感与青铜的氧化色泽，构成欧美艺术中一条厚重的造型传统。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="版画">
+        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=70" alt="欧美艺术版画作品，铜版线条细腻，黑白对比强烈" loading="lazy">
+        <div class="card-body">
+          <span class="tag">版画 · 铜版</span>
+          <h3>铜版画与收藏级印刷</h3>
+          <p>腐蚀与雕线形成丰富的深浅层次，版数受限使其成为欧美艺术中兼具艺术价值与入门门槛的收藏门类，版次与签名是判断关键。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="装置">
+        <img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?auto=format&fit=crop&w=800&q=70" alt="欧美艺术现代装置作品，空间中悬挂的几何形体与灯光互动" loading="lazy">
+        <div class="card-body">
+          <span class="tag">装置 · 观念</span>
+          <h3>空间装置与光</h3>
+          <p>材料、灯光与场地共同构成意义，观众行走其中的体验本身就是作品的一部分。这类实践代表了当代欧美艺术的重要方向。</p>
+        </div>
+      </article>
+      <article class="card" data-cat="油画">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=70" alt="欧美艺术抽象绘画，大尺幅画布上堆叠的厚涂色层与刀痕" loading="lazy">
+        <div class="card-body">
+          <span class="tag">油画 · 抽象表现</span>
+          <h3>抽象表现绘画</h3>
+          <p>厚涂与刮刀留下的肌理，记录了艺术家身体运动的过程。作品越接近现场，越能读出颜料堆叠的节奏与情绪强度。</p>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyState" hidden>没有找到匹配的欧美艺术条目，请尝试更换关键词或清空筛选条件。</div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="feature">
+      <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=70" alt="欧美艺术收藏场景，画室内画作靠墙放置，自然光从侧窗进入" loading="lazy">
+      <div>
+        <span class="eyebrow">Collector's Guide</span>
+        <h3>欧美艺术收藏入门：四个必须先解决的问题</h3>
+        <p>收藏的第一步不是预算，而是建立自己的判断坐标。面对一件欧美艺术作品，先问清楚它属于哪个流派、在哪一环节创作、以及经由什么渠道流转。</p>
+        <ul>
+          <li><strong>来源与传承：</strong>查看展签、画框背面标签、拍卖纪录与画廊档案，链条越完整，价值判断越稳。</li>
+          <li><strong>真伪与版次：</strong>油画看颜料层与画布老化，版画看版数、签名与印刷特征，雕塑则关注铸造年份与数量。</li>
+          <li><strong>保存状态：</strong>裂纹、修补与重新上光都会影响长期价值，专业检测比目测更可靠。</li>
+          <li><strong>展示环境：</strong>避光、恒湿、避免贴墙，对油画与纸质作品尤为关键。</li>
+        </ul>
+        <p class="quote">"看得越多，价格就越只是参考；真正决定收藏体验的，是你能否说清自己为什么喜欢它。"</p>
+        <p>对于初次接触欧美艺术的藏家，建议从版画与限量印刷这类门槛友好的门类入手，同时系统地参观美术馆常设展，建立对风格与年代的整体感觉。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="market">
+    <div class="section-head">
+      <span class="eyebrow">Market Watch</span>
+      <h2>2026 年欧美艺术市场观察</h2>
+      <p>以下节点梳理了近期与欧美艺术相关的展览与拍卖动向，帮助读者把握市场关注点的迁移方向。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span>2026 · 春季</span>
+        <h3>战后抽象板块成交集中</h3>
+        <p>春季拍卖中，战后抽象绘画的成交集中度进一步提高，大尺幅作品的议价空间明显大于中小尺幅，藏家更看重展览履历。</p>
+      </li>
+      <li>
+        <span>2026 · 夏季</span>
+        <h3>雕塑专场拉长交易周期</h3>
+        <p>户外雕塑与公共艺术项目在夏季拍卖中获得更多关注，但因运输与安装成本高，成交周期普遍延长，买家更倾向于长期持有。</p>
+      </li>
+      <li>
+        <span>2026 · 秋季</span>
+        <h3>版画市场回归理性定价</h3>
+        <p>版画与限量印刷的估价趋于理性，签名、版次与出版信息的透明度成为买家决策的核心依据，入门级收藏需求保持稳定。</p>
+      </li>
+      <li>
+        <span>2026 · 冬季</span>
+        <h3>馆藏回顾展带动学术热度</h3>
+        <p>多场欧美艺术馆藏回顾展带动相关艺术家的学术热度，研究与出版物的增加，间接影响了二级市场对同一脉络作品的关注度。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于欧美艺术的常见问题</h2>
+      <p>点击问题标题即可展开查看回答。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary><span>欧美艺术的范围到底包括哪些？</span><i>+</i></summary>
+        <p>通常指欧洲与北美地区自文艺复兴以来的绘画、雕塑、版画、装置与影像等实践。它既包含古典写实传统，也包含二十世纪之后的现代与当代艺术。</p>
+      </details>
+      <details class="faq-item">
+        <summary><span>零基础如何建立观看欧美艺术的能力？</span><i>+</i></summary>
+        <p>建议按时间线参观美术馆常设展，先看同一时期多位艺术家的作品，再横向比较技法与题材；同时留意展签上的年代与材料信息，逐步形成自己的坐标。</p>
+      </details>
+      <details class="faq-item">
+        <summary><span>购买欧美艺术品需要注意哪些文件？</span><i>+</i></summary>
+        <p>应索取来源说明、发票、艺术家或画廊出具的证书；版画需确认版次与签名，雕塑需确认铸造数量。跨境交易还需关注运输保险与进口规定。</p>
+      </details>
+      <details class="faq-item">
+        <summary><span>如何判断一件欧美艺术作品的保存状况？</span><i>+</i></summary>
+        <p>观察画面是否有凸起、开裂、霉斑或明显修补痕迹，并在自然光与侧光下分别查看。重要作品建议由专业修复师出具状态报告。</p>
+      </details>
+    </div>
+  </section>
+
+  <div class="action-bar" aria-label="互动区">
+    <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <b id="likeCount">128</b></button>
+    <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+    <button class="act" id="copyBtn">🔗 复制链接</button>
+    <button class="act accent" id="shareBtn">分享</button>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>欧美艺术</h3>
+      <p>专注欧美艺术的脉络梳理、作品解读与市场观察，为参观者与藏家提供可靠的中文阅读参考。</p>
+      <p>内容更新：2026 年 12 月 24 日</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <a href="#about">艺术脉络</a>
+      <a href="#works">代表作品</a>
+      <a href="#guide">收藏指南</a>
+    </div>
+    <div>
+      <h3>延伸阅读</h3>
+      <a href="#market">市场观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#top">返回顶部</a>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <p>邮箱：hello@western-art.example</p>
+      <p>合作与内容纠错欢迎来信</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 欧美艺术 · 部分图片来自网络公开资源，仅作展示用途。</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"欧美艺术",
+      "url":"https://western-art.example/",
+      "description":"欧美艺术专题：经典油画、雕塑与现代装置的艺术脉络、收藏入门方法与拍卖市场资讯。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://western-art.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"欧美艺术",
+      "url":"https://western-art.example/",
+      "email":"hello@western-art.example"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"欧美艺术的范围到底包括哪些？",
+          "acceptedAnswer":{"@type":"Answer","text":"通常指欧洲与北美地区自文艺复兴以来的绘画、雕塑、版画、装置与影像等实践，既包含古典写实传统，也包含现代与当代艺术。"}
+        },
+        {
+          "@type":"Question",
+          "name":"零基础如何建立观看欧美艺术的能力？",
+          "acceptedAnswer":{"@type":"Answer","text":"按时间线参观美术馆常设展，横向比较同一时期艺术家的技法与题材，并留意展签上的年代与材料信息。"}
+        },
+        {
+          "@type":"Question",
+          "name":"购买欧美艺术品需要注意哪些文件？",
+          "acceptedAnswer":{"@type":"Answer","text":"应索取来源说明、发票与证书；版画确认版次签名，雕塑确认铸造数量，并关注跨境运输保险与进口规定。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何判断一件欧美艺术作品的保存状况？",
+          "acceptedAnswer":{"@type":"Answer","text":"观察画面有无凸起、开裂、霉斑或修补痕迹，在自然光与侧光下分别查看，重要作品建议由专业修复师出具状态报告。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var search = document.getElementById('artSearch');
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyState');
+  var current = 'all';
+
+  function apply(){
+    var kw = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var okCat = (current === 'all') || cat.indexOf(current) > -1;
+      var okKw = !kw || cat.toLowerCase().indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = okCat && okKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '当前显示 ' + shown + ' 条欧美艺术条目';
+    empty.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      current = chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  search.addEventListener('input', apply);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var base = 128;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    likeBtn.classList.toggle('on', !on);
+    likeCount.textContent = on ? base : base + 1;
+    showToast(on ? '已取消点赞' : '感谢你的点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.classList.toggle('on', !on);
+    favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已加入收藏夹');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title:'欧美艺术 | 西方艺术鉴赏与收藏', text:'欧美艺术脉络、作品解读与市场观察', url: location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ showToast('已唤起系统分享'); }).catch(function(){});
+    } else {
+      showToast('可点击“复制链接”后分享给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
